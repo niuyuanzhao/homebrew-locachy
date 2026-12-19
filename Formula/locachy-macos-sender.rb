@@ -2,11 +2,14 @@ class LocachyMacosSender < Formula
   desc "Extended display sender for the LOCachy receiver"
   homepage "https://github.com/niuyuanzhao/locachy-companion"
   url "https://github.com/niuyuanzhao/locachy-companion.git",
-      revision: "03d90c2c0e451f2751b8e157a9a6127a3dcc381a"
-  version "0.6.6"
+      revision: "0391106c07d060837c2e62b63eacd5d9d4ead97c"
+  version "0.8.0"
   license "GPL-3.0-or-later"
   head "https://github.com/niuyuanzhao/locachy-companion.git", branch: "main"
 
+  depends_on "pkgconf" => :build
+  # Botan's C FFI provides SPAKE2+ for pairing by code (botan_spake2p_*, Botan 3.13+).
+  depends_on "botan"
   depends_on macos: :sonoma
 
   # The OpenDisplay revision pinned by extdisplay-sender/macos/build.sh.
