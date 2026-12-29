@@ -2,8 +2,8 @@ class LocachyMacosSender < Formula
   desc "Extended display sender for the LOCachy receiver"
   homepage "https://github.com/niuyuanzhao/locachy-companion"
   url "https://github.com/niuyuanzhao/locachy-companion.git",
-      revision: "3c7ab6cb1bac5708648a1b359c23194cab90a04d"
-  version "0.11.3"
+      revision: "d4167979cc142e3d112176e168b0c23d021a6ef7"
+  version "0.11.4"
   license "GPL-3.0-or-later"
   head "https://github.com/niuyuanzhao/locachy-companion.git", branch: "main"
 
